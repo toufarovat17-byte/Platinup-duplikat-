@@ -61,7 +61,7 @@ serve(async (req) => {
       },
       body: JSON.stringify({
         from: "Kontaktní formulář <onboarding@resend.dev>",
-        to: ["tereza@emailujeme.cz"],
+        to: ["platinup.agency@gmail.com"],
         reply_to: safeEmail,
         subject: `Nová zpráva od ${safeName}`,
         html: `
