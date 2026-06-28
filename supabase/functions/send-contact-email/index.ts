@@ -60,8 +60,9 @@ serve(async (req) => {
         Authorization: `Bearer ${RESEND_API_KEY}`,
       },
       body: JSON.stringify({
-        from: "Kontaktní formulář <send@emailujeme.cz>",
+        from: "Kontaktní formulář <onboarding@resend.dev>",
         to: ["tereza@emailujeme.cz"],
+        reply_to: safeEmail,
         subject: `Nová zpráva od ${safeName}`,
         html: `
           <h2>Nová zpráva z kontaktního formuláře</h2>
